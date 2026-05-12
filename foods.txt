@@ -1,0 +1,39 @@
+1. Шаурма / Shawarma
+RU: Шаурма с курицей, овощами и чесночным соусом
+EN: Chicken shawarma with vegetables and garlic sauce
+
+2. Хот-дог / Hot Dog
+RU: Хот-дог с сосиской, горчицей и жареным луком
+EN: Hot dog with sausage, mustard, and fried onions
+
+3. Тортилья / Tortilla
+RU: Тортилья с курицей, сыром, гуакамоле и кукурузой
+EN: Tortilla with chicken, cheese, guacamole, and corn
+
+4. Чебурек / Cheburek
+RU: Хрустящий чебурек с сочной бараниной и луком
+EN: Crispy cheburek with juicy lamb and onion
+
+5. Пицца / Pizza
+RU: Пицца с беконом, яйцом, сыром и базиликом
+EN: Pizza with bacon, egg, cheese, and fresh basil
+
+6. Бургер / Burger
+RU: Сочный бургер с говядиной, салатом и томатом
+EN: Juicy beef burger with lettuce and tomato
+
+7. Фалафель / Falafel
+RU: Фалафель из нута с тахини и свежими овощами
+EN: Chickpea falafel with tahini and fresh vegetables
+
+8. Картофель фри / French Fries
+RU: Картофель фри с розмарином и пряным соусом
+EN: French fries with rosemary and spicy sauce
+
+9. Тако / Tacos
+RU: Тако со свининой, ананасом, кинзой и сальсой
+EN: Pork tacos with pineapple, cilantro, and salsa
+
+10. Блинчики / Pancakes
+RU: Блинчики с творогом, сгущёнкой или мясом
+EN: Pancakes with cottage cheese, condensed milk, or meat
